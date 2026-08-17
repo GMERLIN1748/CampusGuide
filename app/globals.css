@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #1b1030;
+  --bg: #f5f2fb;
+  --panel: #ffffff;
+  --panel-tint: #ece3fb;
+  --violet: #6d28d9;
+  --violet-deep: #3b1670;
+  --brass: #ad7f27;
+  --line: #d9cbf2;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel-tint: var(--panel-tint);
+  --color-violet: var(--violet);
+  --color-violet-deep: var(--violet-deep);
+  --color-brass: var(--brass);
+  --color-line: var(--line);
+  --font-sans: var(--font-sarabun);
+  --font-display: var(--font-chakra);
+  --font-mono: var(--font-plex-mono);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* Faint architectural grid, used behind hero / plaque panels */
+.bg-blueprint {
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Directory dot-leader, like a printed index page: "Name ..... 12" */
+.dot-leader {
+  flex: 1 1 auto;
+  min-width: 0.75rem;
+  border-bottom: 1px dotted var(--line);
+  margin: 0 0.5rem 0.3rem;
+}
